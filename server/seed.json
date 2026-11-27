@@ -1,0 +1,502 @@
+[
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Jaipur?",
+    "answer": "Consider Amber Fort, City Palace, Hawa Mahal and Jantar Mantar. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Jaipur?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as Amber Fort, City Palace, Hawa Mahal and Jantar Mantar. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Jaipur?",
+    "answer": "Consider old city or MI Road. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Jaipur on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in old city or MI Road, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Jaipur?",
+    "answer": "October to March is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Goa?",
+    "answer": "Consider Old Goa churches, Panjim, beaches and spice plantations. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Goa?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as Old Goa churches, Panjim, beaches and spice plantations. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Goa?",
+    "answer": "Consider Panjim or a beach area. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Goa on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in Panjim or a beach area, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Goa?",
+    "answer": "November to February is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Delhi?",
+    "answer": "Consider Red Fort, Humayun’s Tomb, Qutub Minar and India Gate. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Delhi?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as Red Fort, Humayun’s Tomb, Qutub Minar and India Gate. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Delhi?",
+    "answer": "Consider Connaught Place or near a metro station. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Delhi on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in Connaught Place or near a metro station, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Delhi?",
+    "answer": "October to March is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Agra?",
+    "answer": "Consider Taj Mahal, Agra Fort and Mehtab Bagh. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Agra?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as Taj Mahal, Agra Fort and Mehtab Bagh. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Agra?",
+    "answer": "Consider Taj Ganj. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Agra on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in Taj Ganj, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Agra?",
+    "answer": "October to March is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Mumbai?",
+    "answer": "Consider Gateway of India, Marine Drive and Elephanta Caves. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Mumbai?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as Gateway of India, Marine Drive and Elephanta Caves. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Mumbai?",
+    "answer": "Consider Colaba or a suburban rail-connected area. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Mumbai on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in Colaba or a suburban rail-connected area, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Mumbai?",
+    "answer": "November to February is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Udaipur?",
+    "answer": "Consider City Palace, Lake Pichola and Saheliyon Ki Bari. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Udaipur?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as City Palace, Lake Pichola and Saheliyon Ki Bari. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Udaipur?",
+    "answer": "Consider near the old city. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Udaipur on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in near the old city, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Udaipur?",
+    "answer": "October to March is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Manali?",
+    "answer": "Consider Hadimba Temple, Old Manali and Solang Valley. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Manali?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as Hadimba Temple, Old Manali and Solang Valley. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Manali?",
+    "answer": "Consider Old Manali or central Manali. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Manali on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in Old Manali or central Manali, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Manali?",
+    "answer": "March to June for milder weather is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Varanasi?",
+    "answer": "Consider river ghats, Sarnath and the old city. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Varanasi?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as river ghats, Sarnath and the old city. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Varanasi?",
+    "answer": "Consider near the ghats or a road-accessible hotel. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Varanasi on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in near the ghats or a road-accessible hotel, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Varanasi?",
+    "answer": "October to March is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Kochi?",
+    "answer": "Consider Fort Kochi, Mattancherry and waterfront areas. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Kochi?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as Fort Kochi, Mattancherry and waterfront areas. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Kochi?",
+    "answer": "Consider Fort Kochi. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Kochi on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in Fort Kochi, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Kochi?",
+    "answer": "November to February is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Destinations",
+    "question": "What are the main attractions in Bengaluru?",
+    "answer": "Consider Lalbagh, Cubbon Park and Bangalore Palace. Check opening days, access and ticket requirements before visiting."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How can I plan a three-day trip to Bengaluru?",
+    "answer": "Day 1: explore central sights. Day 2: visit additional attractions such as Lalbagh, Cubbon Park and Bangalore Palace. Day 3: allow time for local markets, food and departure. Group nearby sights and verify travel times."
+  },
+  {
+    "category": "Accommodation",
+    "question": "Where should I stay in Bengaluru?",
+    "answer": "Consider near a metro station. Compare recent reviews, transport access, cancellation terms and total price."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I travel to Bengaluru on a budget?",
+    "answer": "Use public transport where practical, compare guesthouses in near a metro station, eat at reputable local restaurants and budget separately for entry tickets and transfers."
+  },
+  {
+    "category": "Weather",
+    "question": "When is a good time to visit Bengaluru?",
+    "answer": "October to February is generally a useful period to consider. Check local weather, holidays and seasonal closures before booking."
+  },
+  {
+    "category": "Documents",
+    "question": "What documents should I carry for international travel?",
+    "answer": "Carry a valid passport, applicable visa or authorization, itinerary, insurance details and copies of essential documents. Verify requirements with official authorities."
+  },
+  {
+    "category": "Documents",
+    "question": "How do I check visa requirements?",
+    "answer": "Check the destination government or embassy website using your nationality, purpose and travel dates. Rules can change."
+  },
+  {
+    "category": "Documents",
+    "question": "What if my passport is lost abroad?",
+    "answer": "Contact local police where appropriate and your embassy or consulate for replacement travel documents."
+  },
+  {
+    "category": "Documents",
+    "question": "What is passport validity?",
+    "answer": "Many destinations impose remaining validity requirements; confirm the exact rule with the destination authority and airline."
+  },
+  {
+    "category": "Documents",
+    "question": "What is a transit visa?",
+    "answer": "Some countries require authorization even for airport transit; check nationality, airport, terminal changes and itinerary."
+  },
+  {
+    "category": "Flights",
+    "question": "How can I find cheaper flights?",
+    "answer": "Compare flexible dates, nearby airports, baggage fees and cancellation conditions before buying."
+  },
+  {
+    "category": "Flights",
+    "question": "What is a PNR?",
+    "answer": "A passenger name record is a reservation record; its reference can help retrieve a booking. It is not necessarily proof of ticket issuance."
+  },
+  {
+    "category": "Flights",
+    "question": "What is the difference between booking and ticketing?",
+    "answer": "A reservation holds itinerary details; ticket issuance confirms the travel document subject to fare conditions."
+  },
+  {
+    "category": "Flights",
+    "question": "What is online check-in?",
+    "answer": "Airlines may allow check-in online before departure. Confirm the airline's window and document requirements."
+  },
+  {
+    "category": "Flights",
+    "question": "What if my flight is cancelled?",
+    "answer": "Contact the airline for rebooking or refund options and check applicable passenger rights and insurance."
+  },
+  {
+    "category": "Flights",
+    "question": "What is a layover?",
+    "answer": "A layover is time between connecting flights. Allow sufficient time for security, immigration and terminal transfers."
+  },
+  {
+    "category": "Flights",
+    "question": "How early should I arrive at the airport?",
+    "answer": "Follow airline and airport guidance; allow extra time for international travel, baggage and peak periods."
+  },
+  {
+    "category": "Flights",
+    "question": "What are baggage allowances?",
+    "answer": "Allowances vary by airline, route and fare. Check cabin and checked baggage limits directly with the airline."
+  },
+  {
+    "category": "Flights",
+    "question": "Can I carry liquids in cabin baggage?",
+    "answer": "Security rules vary by airport and route; check official restrictions and pack liquids accordingly."
+  },
+  {
+    "category": "Flights",
+    "question": "What is a connecting flight?",
+    "answer": "A journey involving a change of aircraft. Check whether bags transfer and whether connections are protected on one ticket."
+  },
+  {
+    "category": "Accommodation",
+    "question": "How do I choose a safe hotel?",
+    "answer": "Review recent feedback, location, access, security and cancellation policies; confirm the property through reputable channels."
+  },
+  {
+    "category": "Accommodation",
+    "question": "What is a hostel?",
+    "answer": "A hostel offers budget accommodation, often shared rooms and common facilities; check lockers and house rules."
+  },
+  {
+    "category": "Accommodation",
+    "question": "What is hotel check-in?",
+    "answer": "The process of registering at a property; check ID requirements, check-in time and deposit policies."
+  },
+  {
+    "category": "Accommodation",
+    "question": "What is a refundable hotel booking?",
+    "answer": "A booking eligible for cancellation under specified conditions; read the deadline and any fees."
+  },
+  {
+    "category": "Accommodation",
+    "question": "What is a homestay?",
+    "answer": "Accommodation in a residential property, often hosted locally; check amenities, privacy and reviews."
+  },
+  {
+    "category": "Budget",
+    "question": "How do I create a travel budget?",
+    "answer": "Estimate transport, lodging, food, activities, insurance and an emergency reserve; compare actual quotes."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I save money on food while travelling?",
+    "answer": "Choose reputable local eateries, carry safe drinking water and compare meal options near accommodation."
+  },
+  {
+    "category": "Budget",
+    "question": "How should I exchange currency?",
+    "answer": "Compare total exchange costs at regulated providers and check card foreign transaction fees."
+  },
+  {
+    "category": "Budget",
+    "question": "Should I carry cash or cards?",
+    "answer": "Use a mix suitable for the destination, keep backup funds separately and check ATM fees."
+  },
+  {
+    "category": "Budget",
+    "question": "How can I avoid travel scams?",
+    "answer": "Use trusted booking channels, verify prices, avoid pressure tactics and never share payment codes."
+  },
+  {
+    "category": "Safety",
+    "question": "How can I travel safely alone?",
+    "answer": "Share itinerary with a trusted person, choose reputable accommodation and transport, and follow local advisories."
+  },
+  {
+    "category": "Safety",
+    "question": "What should I do in a travel emergency?",
+    "answer": "Contact local emergency services and your insurer or consulate as appropriate. Keep emergency contacts accessible."
+  },
+  {
+    "category": "Safety",
+    "question": "How can I protect my belongings?",
+    "answer": "Keep valuables secure, use lockers where available and avoid leaving bags unattended."
+  },
+  {
+    "category": "Safety",
+    "question": "What should I know about travel insurance?",
+    "answer": "Compare medical, cancellation, baggage and evacuation coverage, exclusions and claim procedures."
+  },
+  {
+    "category": "Safety",
+    "question": "How can I stay healthy while travelling?",
+    "answer": "Check destination health advice, carry prescribed medication legally, hydrate and use safe food and water."
+  },
+  {
+    "category": "Packing",
+    "question": "What should I pack for a beach trip?",
+    "answer": "Pack sun protection, swimwear, light clothes, water bottle and waterproof storage; follow local beach safety advice."
+  },
+  {
+    "category": "Packing",
+    "question": "What should I pack for a mountain trip?",
+    "answer": "Carry layers, sturdy footwear, rain protection and essential medication; check altitude and weather conditions."
+  },
+  {
+    "category": "Packing",
+    "question": "What should I pack for international travel?",
+    "answer": "Pack documents, suitable clothing, chargers, adapter, essential medication and copies of reservations."
+  },
+  {
+    "category": "Packing",
+    "question": "How can I pack light?",
+    "answer": "Choose versatile layers, plan laundry and check airline baggage limits."
+  },
+  {
+    "category": "Packing",
+    "question": "Do I need a travel adapter?",
+    "answer": "Check destination plug type and voltage; an adapter does not necessarily convert voltage."
+  },
+  {
+    "category": "Transport",
+    "question": "How do I travel by train in India?",
+    "answer": "Use official railway booking channels, check station codes, ticket status and identification requirements."
+  },
+  {
+    "category": "Transport",
+    "question": "How can I book a bus safely?",
+    "answer": "Use reputable operators, verify boarding point and cancellation terms, and share journey details."
+  },
+  {
+    "category": "Transport",
+    "question": "How do I choose airport transport?",
+    "answer": "Compare official taxis, public transit and hotel transfers for cost, hours and luggage needs."
+  },
+  {
+    "category": "Transport",
+    "question": "What should I check before renting a car?",
+    "answer": "Check license requirements, insurance, deposit, fuel policy and local driving rules."
+  },
+  {
+    "category": "Transport",
+    "question": "How can I use public transport abroad?",
+    "answer": "Check official route maps, ticket systems, operating hours and accessibility."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How do I plan a family trip?",
+    "answer": "Choose age-appropriate activities, allow rest breaks and check family accommodation and transport needs."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How do I plan a honeymoon?",
+    "answer": "Agree on budget, pace and preferred experiences; compare accommodation and allow flexible time."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How do I plan a weekend trip?",
+    "answer": "Choose a nearby destination, minimize transit and prioritize a few attractions."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How do I plan an accessible trip?",
+    "answer": "Confirm step-free routes, accessible rooms, transport and assistance directly with providers."
+  },
+  {
+    "category": "Itineraries",
+    "question": "How do I plan a business trip?",
+    "answer": "Coordinate meeting locations, flexible transport, reliable connectivity and expense documentation."
+  },
+  {
+    "category": "General",
+    "question": "What is sustainable tourism?",
+    "answer": "Reduce waste, respect local communities, use lower-impact transport where practical and support local businesses."
+  },
+  {
+    "category": "General",
+    "question": "How do I get mobile internet abroad?",
+    "answer": "Compare roaming, local SIM and eSIM options; check device compatibility and registration requirements."
+  },
+  {
+    "category": "General",
+    "question": "How do I handle jet lag?",
+    "answer": "Adjust sleep gradually, use daylight and maintain hydration; allow recovery time after arrival."
+  },
+  {
+    "category": "General",
+    "question": "How do I respect local customs?",
+    "answer": "Research dress, photography, religious sites and etiquette; ask permission when uncertain."
+  },
+  {
+    "category": "General",
+    "question": "How do I check current travel advisories?",
+    "answer": "Consult official government travel advisories and destination authorities before departure."
+  }
+]
