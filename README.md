@@ -1,4 +1,4 @@
-# TravelMind AI — Sysquare assessment
+# TravelMind AI
 React/Vite client, Express API, MongoDB Atlas and an OpenAI-compatible LLM. The model selects relevant FAQ IDs by meaning, then synthesizes an answer using the selected answers. The catalog is fetched anew on every request, so admin edits are immediately available. This is LLM-based retrieval, not vector embeddings. The 100 initial entries are general editorial guidance, not live travel data. No booking or live search is implemented. Age analytics count questions, not unique people. Most retrieved questions counts FAQ references, not exact user queries. Chat turns are independent.
 
 ## Local setup (Node 20+)
